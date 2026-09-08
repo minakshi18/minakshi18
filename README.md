@@ -1,10 +1,10 @@
 Hi there, I'm Meenakshi! 👋
 
-I am a 3rd-year Computer Science student passionate about Python and Data Structures. I am currently focusing on improving my problem-solving skills to build efficient software.
+I am a 4th-year Computer Science student passionate about working with data, uncovering actionable insights, and building end-to-end analytical solutions.
 
 -  Education: B.Tech in Computer Science 
--  Tech Stack: Python, SQL
--  Currently Learning: Advanced Data Structures & Algorithms (DSA), OOPs concepts
--  Goals: Working towards becoming a Software Engineer
+-  Tech Stack: Python (Pandas, NumPy), SQL, Excel, Power BI/ Tableau
+-  Currently Learning: Advanced SQL, Data Visualization & Statistical Analysis
+-  Goals: Working towards becoming a Data Analyst
 
-Open to connecting for internships and coding discussions!
+Open to collaborating on data analysis projects, internships, and data-driven discussions!
